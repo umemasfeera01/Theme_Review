@@ -1,0 +1,17 @@
+{
+  "name": "percy_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@percy/cli": "^1.31.4",
+    "@percy/playwright": "^1.0.10",
+    "@playwright/test": "^1.56.1"
+  }
+}
